@@ -33,10 +33,17 @@ Rider batching and rate limiting.
 No reassignment if a rider goes offline after accepting. ETA is approximate.
 
 ## AI usage
-- AI (Claude) helped: design, code, tests, simulator, deployment guidance.
-- AI checked: tests and local load tests.
-- My work: set up Docker and fixed install and network issues, published the
-  repo, set up Render with Postgres and Redis, and configured the secrets
-  and uptime job.
-- I verified: load tests locally and live, admin login, rate limiting, batching.
-- Not verified: AI-written support answers (no API key).
+AI (Claude) wrote the design, code, tests and simulator, ran local tests,
+and guided the deployment.
+
+My work:
+- Set up the local Docker environment and resolved virtualization, DNS and
+  image download problems.
+- Published the repository and fixed Git authentication and remote errors.
+- Deployed to Render with Postgres and Redis, and configured the secrets.
+- Load tested the live app (up to 300 orders, 100 riders).
+- Verified admin login, rate limiting and batching on the live app.
+- Investigated a 502 outage using deploy events and logs, then confirmed recovery.
+- Set up a scheduled health check.
+
+Not yet verified: AI-written support answers (no API key).
