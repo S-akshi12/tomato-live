@@ -33,8 +33,8 @@ Rider batching and rate limiting.
 No reassignment if a rider goes offline after accepting. ETA is approximate.
 
 ## AI usage
-AI (Claude) wrote the design, code, tests and simulator, ran local tests,
-and guided the deployment.
+- AI (Claude) helped: design, code, tests, simulator and deployment guidance.
+- AI checked: ran tests and local load tests before handing over the code.
 
 My work:
 - Set up the local Docker environment and resolved virtualization, DNS and
